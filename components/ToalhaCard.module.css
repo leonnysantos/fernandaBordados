@@ -1,0 +1,35 @@
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 10px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.imagem {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.nome {
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* responsividade */
+@media (max-width: 600px) {
+    .card {
+        padding: 10px;
+    }
+
+    .nome {
+        font-size: 16px;
+    }
+}

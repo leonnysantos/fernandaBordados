@@ -1,0 +1,34 @@
+.container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.imagem {
+    height: 600px;
+    width: auto;
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.nome {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* celular */
+@media (max-width: 600px) {
+    .nome {
+        font-size: 24px;
+    }
+
+    .imagem {
+        height: 360px;
+        width: 360px;
+        max-width: 100%;
+        border-radius: 10px;
+    }
+}

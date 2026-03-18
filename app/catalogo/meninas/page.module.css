@@ -1,0 +1,29 @@
+.container {
+    padding: 40px;
+}
+
+.titulo {
+    font-size: 32px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* tablet */
+@media (max-width: 900px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* celular */
+@media (max-width: 300px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
